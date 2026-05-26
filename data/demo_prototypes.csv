@@ -1,0 +1,7 @@
+condition_name,prototype,type
+dissatisfaction,"The citizen expresses dissatisfaction, frustration, complaint, anger, disappointment, repeated complaint, or negative evaluation. 市民表达不满、抱怨、愤怒、失望、反复投诉、认为答复敷衍。",condition
+policy_demand,"The citizen asks for policy clarification, adjustment, implementation, public explanation, application procedure, standard, contact person, or responsible department. 市民提出政策解释、办理流程、标准公开、责任部门、执行改进或申请说明等诉求。",condition
+coproduction_request,"The citizen shows willingness to cooperate with government, participate in community work, provide feedback, join training, volunteer, or help with implementation. 市民表达愿意配合政府、参与社区活动、志愿服务、协商、问卷调查或共同治理。",condition
+trust,"The citizen expresses trust, appreciation, recognition, confidence, thanks, or positive evaluation of public officials or community governance. 市民表达信任、感谢、认可、积极评价、相信社区或政府会处理。",condition
+urgency,"The text describes urgent risk, safety concern, danger, serious disruption, immediate repair need, or time-sensitive problem. 文本体现紧急风险、安全隐患、严重影响生活、需要马上维修或立即处理。",condition
+responsiveness,"The government provides a clear, concrete, respectful, actionable response with timeline, responsible department, contact information, next steps, or explanation. 政府回应清晰、具体、尊重，并提供时间表、责任部门、联系人、处理编号或下一步安排。",outcome

@@ -1,0 +1,5 @@
+config_id,configuration,n_cases,positive_outcomes,consistency,coverage,configuration_type,interpretation
+C1,~dissatisfaction * ~policy_demand * ~coproduction_request * ~trust * urgency,5,5,1.0,0.227,fully_consistent_positive,~dissatisfaction * ~policy_demand * ~coproduction_request * ~trust * urgency → outcome
+C2,~dissatisfaction * ~policy_demand * coproduction_request * ~trust * ~urgency,5,5,1.0,0.227,fully_consistent_positive,~dissatisfaction * ~policy_demand * coproduction_request * ~trust * ~urgency → outcome
+C3,~dissatisfaction * ~policy_demand * ~coproduction_request * trust * ~urgency,1,1,1.0,0.045,fully_consistent_positive,~dissatisfaction * ~policy_demand * ~coproduction_request * trust * ~urgency → outcome
+C4,~dissatisfaction * ~policy_demand * coproduction_request * trust * ~urgency,1,1,1.0,0.045,fully_consistent_positive,~dissatisfaction * ~policy_demand * coproduction_request * trust * ~urgency → outcome

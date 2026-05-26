@@ -1,0 +1,9 @@
+dissatisfaction,policy_demand,coproduction_request,trust,urgency,n_cases,positive_outcomes,negative_outcomes,consistency,coverage,outcome_value,configuration_type
+0,0,0,0,1,5,5,0,1.0,0.227,1,fully_consistent_positive
+0,0,1,0,0,5,5,0,1.0,0.227,1,fully_consistent_positive
+0,0,0,1,0,1,1,0,1.0,0.045,1,fully_consistent_positive
+0,0,1,1,0,1,1,0,1.0,0.045,1,fully_consistent_positive
+0,1,0,1,0,3,2,1,0.667,0.091,1,mixed_or_contradictory
+0,0,0,0,0,7,4,3,0.571,0.182,1,mixed_or_contradictory
+0,1,0,0,0,10,4,6,0.4,0.182,0,mixed_or_contradictory
+1,0,0,0,0,4,0,4,0.0,0.0,0,fully_consistent_negative
